@@ -12,6 +12,7 @@ from sklearn.model_selection import cross_val_score
 from sklearn.pipeline import Pipeline
 
 sklearn.set_config(transform_output='pandas')
+
 #Pobranie danych z Kaggle
 path = kagglehub.competition_download('home-data-for-ml-course')
 print("Path to competition files:", path)
